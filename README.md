@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/citypulse-header-static.svg">
-  <img src="docs/assets/citypulse-header.svg" alt="CITYPULSE — Predict Demand. Optimize Supply. Build Smarter Cities." width="1200" height="420">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/citypulse-header-static.png">
+  <img src="docs/assets/citypulse-header.gif" alt="CITYPULSE — Predict Demand. Optimize Supply. Build Smarter Cities.">
 </picture>
 
 <p align="center">
